@@ -1,0 +1,9 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+body{background:#f2f5f6;color:#163345}
+header,main{width:min(94%,960px);margin:2rem auto}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1{font-family:Georgia,serif}
+nav a{margin-right:1rem;color:#14645d;font-weight:600}
+main{background:white;padding:clamp(16px,4vw,42px);border-radius:16px;overflow:auto}
+form{max-width:560px}label{margin:8px 0}input[type=range]{width:100%}
+.btn-primary{background:#12665e;border-color:#12665e;margin-top:1rem}

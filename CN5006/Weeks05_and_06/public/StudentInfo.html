@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>Student form</title><link rel="stylesheet" href="style.css">
+<form action="/submit-data" method="post">
+<label>First name<input required name="firstName" value="Maya"></label>
+<label>Last name<input required name="lastName" value="Shah"></label>
+<label>Email<input type="email" required name="email" value="maya@example.org"></label>
+<label>Age<input type="number" required name="myAge" min="1" value="24"></label>
+<fieldset><legend>Gender</legend><label><input type="radio" name="gender" value="Female" checked>Female</label> <label><input type="radio" name="gender" value="Male">Male</label> <label><input type="radio" name="gender" value="Other">Other</label></fieldset>
+<fieldset><legend>Qualifications</legend><label><input type="checkbox" name="Qual" value="GCSE">GCSE</label> <label><input type="checkbox" name="Qual" value="A-level">A-level</label> <label><input type="checkbox" name="Qual" value="HNC">HNC</label> <label><input type="checkbox" name="Qual" value="HND">HND</label> <label><input type="checkbox" name="Qual" value="BSc" checked>BSc</label> <label><input type="checkbox" name="Qual" value="Master">Master</label> <label><input type="checkbox" name="Qual" value="PhD">PhD</label></fieldset>
+<button>Submit student</button></form>

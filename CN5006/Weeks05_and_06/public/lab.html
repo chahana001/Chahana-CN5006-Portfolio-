@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CN5006 · Weeks 5 and 6</title><link rel="stylesheet" href="style.css"><script defer src="lab.js"></script><script defer src="react.js"></script>
+<header><b>Chahana</b><span>CN5006 &nbsp; / &nbsp; Group 18 &nbsp; / &nbsp; Weeks 5–6</span></header>
+<nav><a href="#routes">1 · Routes</a><a href="#student">2 · Student form</a><a href="#person">3 · Person form</a><a href="#mongo">4 · MongoDB</a><a href="#rest">5 · Student API</a><a href="#vat">6 · React VAT</a></nav>
+<main id="routes"><small>WEEK 5 &nbsp; / &nbsp; EXPRESS</small><h1>Routes and parameters</h1>
+<p>Compare the two user IDs, then check what happens when “users” changes to “user”. The final student ID is absent from the starter file.</p>
+<button id="test">Run route checks</button><div id="routeRows"></div></main>
+<main hidden id="student"><small>WEEK 5 &nbsp; / &nbsp; HTML FORM</small><h1>Student details</h1><div data-path="/studentinfo"></div></main>
+<main hidden id="person"><small>WEEK 5 &nbsp; / &nbsp; MONGOOSE</small><h1>Add a person</h1><div data-path="/Showform"></div></main>
+<main hidden id="mongo"><small>WEEK 5 &nbsp; / &nbsp; EMPLOYEE API</small><h1>MongoDB operations</h1>
+<p>Database <b>Chahana_CN5006_Batch2.people</b> · Update and delete apply only to the three examples added here. Run the buttons in order.</p>
+<div class="commands"><button data-call="GET /persons">List people</button><button data-call="POST /insertMany">Insert 3 examples</button><button data-call="GET /findFemalesOver30">Women aged 30+</button><button data-call="GET /countDocuments">Count</button><button data-call="PUT /updateManyPersons">Set example women’s pay to 5555</button><button class="danger" data-call="DELETE /deleteManyPersons">Remove examples</button></div></main>
+<main hidden id="rest"><small>WEEK 6 &nbsp; / &nbsp; JSON DATA</small><h1>Student REST API</h1><p>Use the sample records in order. Reset restores the original three students in memory.</p>
+<div class="commands"><button data-call="GET /GetStudents">List students</button><button data-call="GET /GetStudent/1">Find ID 1</button><button data-call="POST /AddStudent/313/Maya/24/MSc/maya@example.org">Add ID 313</button><button data-call="GET /GetStudent/313">Find ID 313</button><button class="danger" data-call="DELETE /delete/3">Delete ID 3</button><button data-call="POST /reset-students">Reset</button></div></main>
+<main hidden id="vat"><small>WEEK 6 &nbsp; / &nbsp; REACT PROPS</small><h1>Welcome and product VAT</h1><div id="react"></div></main>
+</html>
